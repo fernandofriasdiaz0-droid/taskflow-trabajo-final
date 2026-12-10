@@ -1,0 +1,33 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "1. TaskFlow Backend Express (:4000)",
+      "type": "shell",
+      "command": "npm run dev",
+      "options": { "cwd": "${workspaceFolder}/backend" },
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "2. TaskFlow Frontend Next.js (:3000)",
+      "type": "shell",
+      "command": "npm run dev",
+      "options": { "cwd": "${workspaceFolder}/frontend" },
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "🚀 Levantar TaskFlow Completo (Backend + Next.js)",
+      "dependsOrder": "parallel",
+      "dependsOn": [
+        "1. TaskFlow Backend Express (:4000)",
+        "2. TaskFlow Frontend Next.js (:3000)"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    }
+  ]
+}

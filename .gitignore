@@ -1,0 +1,25 @@
+# Dependencias (NO incluir en GitHub ni en el ZIP de entrega)
+node_modules/
+*/node_modules/
+
+# Carpetas compiladas
+dist/
+*/dist/
+.next/
+*/.next/
+out/
+*/out/
+
+# Variables de entorno y secretos (NUNCA exponer en código fuente)
+.env
+.env.local
+.env.production
+*/.env
+*/.env.local
+*/.env.production
+
+# Logs y temporales
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
