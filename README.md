@@ -3,6 +3,8 @@
 > **Trabajo Final — Desarrollo Web Full Stack**  
 > **Autor:** Jose Fernando Frias Diaz (`@fernandofriasdiaz0-droid`)  
 > **Repositorio GitHub:** [`https://github.com/fernandofriasdiaz0-droid/taskflow-trabajo-final`](https://github.com/fernandofriasdiaz0-droid/taskflow-trabajo-final)  
+> **Aplicación Publicada en la Nube (Next.js en Vercel):** [`https://taskflow-trabajo-final.vercel.app`](https://taskflow-trabajo-final.vercel.app)  
+> **Servidor API REST (Node.js/Express en Render + MongoDB Atlas):** [`https://taskflow-backend-api-rdtt.onrender.com/api/health`](https://taskflow-backend-api-rdtt.onrender.com/api/health)  
 > **Stack:** Node.js + Express + TypeScript + MongoDB (Mongoose) + React / **Next.js** + HTML5 & CSS3 + JWT & Bcrypt
 
 ---

@@ -1,0 +1,18 @@
+====================================================================
+TRABAJO FINAL — TaskFlow: Gestión Personal de Tareas
+Next.js (React) + Node.js + Express + TypeScript + MongoDB + JWT
+Estudiante: Jose Fernando Frias Diaz (@fernandofriasdiaz0-droid)
+====================================================================
+
+1. Enlace de la Aplicación Publicada en la Nube (Next.js en Vercel):
+   https://taskflow-trabajo-final.vercel.app
+
+2. Enlace del Repositorio en GitHub:
+   https://github.com/fernandofriasdiaz0-droid/taskflow-trabajo-final
+
+3. Enlace del Servidor Backend API REST (Render + MongoDB Atlas):
+   https://taskflow-backend-api-rdtt.onrender.com/api/health
+
+4. Cuentas de Demostración (para comprobar separación de usuarios):
+   - Usuario 1: fernando@taskflow.com  |  Contraseña: Task123!
+   - Usuario 2: maria@taskflow.com     |  Contraseña: Task123!
