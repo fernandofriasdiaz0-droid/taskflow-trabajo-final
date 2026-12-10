@@ -10,7 +10,7 @@ export const connectDatabase = async (): Promise<void> => {
 
   try {
     await mongoose.connect(uri, {
-      serverSelectionTimeoutMS: isProd ? 10000 : 3500,
+      serverSelectionTimeoutMS: 10000,
     });
     dbMode = 'mongodb';
     console.log(`✅ MongoDB conectado correctamente (${isProd ? 'Producción/Atlas' : 'Local/Atlas'})`);
