@@ -22,7 +22,9 @@ export const connectDatabase = async (): Promise<void> => {
 
     console.warn('⚠️  MongoDB local no detectado. Iniciando MongoDB en memoria para desarrollo...');
     const { MongoMemoryServer } = await import('mongodb-memory-server');
-    const mongod = await MongoMemoryServer.create();
+    const mongod = await MongoMemoryServer.create({
+      instance: { launchTimeout: 30000 },
+    });
     await mongoose.connect(mongod.getUri());
     dbMode = 'in-memory';
     console.log('✅ Servidor MongoDB en memoria activo para pruebas locales.');
